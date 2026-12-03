@@ -75,7 +75,7 @@
       cursor: zoom-in;
     }
 
-    /* Keep document/floorplan readable without cropping edges */
+
     .slide img.contain-fit {
       object-fit: contain;
       background: #0f172a;
@@ -584,26 +584,33 @@
       <div class="slides-track" id="slidesTrack">
         <!-- Slide 1: Walkthrough Video -->
         <div class="slide">
-          <video id="propVideo" src="YOUR_VIDEO_FILE.mp4" controls playsinline preload="metadata"></video>
+          <video id="propVideo" src="walkthrough.mp4" controls playsinline preload="metadata"></video>
           <span class="slide-caption">🎥 Walkthrough Video</span>
         </div>
 
-        <!-- Slide 2: Hall & Room Photo -->
-        <div class="slide">
-          <img src="hall-photo.png" alt="Hall and Living Room View" onclick="openLightbox(this.src)" />
-          <span class="slide-caption">🏠 Hall & Living Room (Tap to Zoom)</span>
-        </div>
-
-        <!-- Slide 3: 3D Floor Plan -->
         <div class="slide">
           <img class="contain-fit" src="3d-floorplan.png" alt="3D 1BHK Floor Plan" onclick="openLightbox(this.src)" />
           <span class="slide-caption">📐 3D 1BHK Layout Plan (Tap to Zoom)</span>
         </div>
-
-        <!-- Slide 4: Property Annexure Document -->
+        
         <div class="slide">
-          <img class="contain-fit" src="property-doc.jpg" alt="Property Details Annexure" onclick="openLightbox(this.src)" />
-          <span class="slide-caption">📄 Registry & Area Details (Tap to Zoom)</span>
+          <img src="lroom.png" alt="Living Room View" onclick="openLightbox(this.src)" />
+          <span class="slide-caption">🏠 Living Room (Tap to Zoom)</span>
+        </div>
+
+         <div class="slide">
+          <img class="contain-fit" src="kitchen.png" alt="Kitchen" onclick="openLightbox(this.src)" />
+          <span class="slide-caption">📐 Kitchen (Tap to Zoom)</span>
+        </div>
+
+        <div class="slide">
+          <img class="contain-fit" src="hall.png" alt="Property Details Annexure" onclick="openLightbox(this.src)" />
+          <span class="slide-caption">📄 Hall (Tap to Zoom)</span>
+          
+        <div class="slide">
+          <img class="contain-fit" src="washroom.png" alt="Washroom" onclick="openLightbox(this.src)" />
+          <span class="slide-caption">📐 Washroom (Tap to Zoom)</span>
+        </div>
         </div>
       </div>
 
