@@ -3,10 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Flat for Sale – Prime Square, Balyakheda, Indore</title>
+  <title>Flat for Sale - Omaxe City 1 , Prime Square</title>
+
+  <!-- Social / WhatsApp Link Share Preview Metadata -->
+  <meta property="og:title" content="Flat for Sale - Omaxe City 1 , Prime Square" />
+  <meta property="og:description" content="1st Floor 1BHK Flat (Unit 114) at Prime Square, Omaxe City 1 / Balyakheda, Indore. Direct owner sale with walkthrough video, 3D floor plan & ROI calculator." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/Clean-Scripts/flat/main/3d-floorplan.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Flat for Sale - Omaxe City 1 , Prime Square" />
+
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/Clean-Scripts/flat/main/fevicon.png" />
-  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/Clean-Scripts/flat/main/fevicon.png" />  
+  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/Clean-Scripts/flat/main/fevicon.png" />
+
+  <!-- Core GSAP + ScrollTrigger (Required in this exact order) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
   <style>
     * {
       box-sizing: border-box;
@@ -75,7 +88,6 @@
     .slide img {
       cursor: zoom-in;
     }
-
 
     .slide img.contain-fit {
       object-fit: contain;
@@ -200,7 +212,7 @@
       margin-bottom: 16px;
     }
 
-    /* Price Box with Strike & Discount Badge */
+    /* Price Box with Strike & Auto Discount Badge */
     .price-box {
       background: linear-gradient(135deg, #0ea5e9, #2563eb);
       padding: 16px 18px;
@@ -258,7 +270,7 @@
       line-height: 1.1;
     }
 
-    /* 4-Item Specs Grid (including Built in 2021) */
+    /* 4-Item Specs Grid */
     .specs {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -583,42 +595,43 @@
       <span class="year-badge">Built in 2021</span>
 
       <div class="slides-track" id="slidesTrack">
-  <!-- Slide 1: Walkthrough Video -->
-  <div class="slide">
-    <video id="propVideo" src="walkthrough.mp4" controls playsinline preload="metadata"></video>
-    <span class="slide-caption">🎥 Walkthrough Video</span>
-  </div>
+        <!-- Slide 1: Walkthrough Video -->
+        <div class="slide">
+          <video id="propVideo" src="walkthrough.mp4" controls playsinline preload="metadata"></video>
+          <span class="slide-caption">🎥 Walkthrough Video</span>
+        </div>
 
-  <!-- Slide 2: 3D Floor Plan -->
-  <div class="slide">
-    <img class="contain-fit" src="3d-floorplan.png" alt="3D 1BHK Floor Plan" onclick="openLightbox(this.src)" />
-    <span class="slide-caption">📐 3D 1BHK Layout Plan (Tap to Zoom)</span>
-  </div>
+        <!-- Slide 2: 3D Floor Plan -->
+        <div class="slide">
+          <img class="contain-fit" src="3d-floorplan.png" alt="3D 1BHK Floor Plan" onclick="openLightbox(this.src)" />
+          <span class="slide-caption">📐 3D 1BHK Layout Plan (Tap to Zoom)</span>
+        </div>
 
-  <!-- Slide 3: Living Room -->
-  <div class="slide">
-    <img src="lroom.png" alt="Living Room View" onclick="openLightbox(this.src)" />
-    <span class="slide-caption">🛏️ Living Room (Tap to Zoom)</span>
-  </div>
+        <!-- Slide 3: Living Room -->
+        <div class="slide">
+          <img src="lroom.png" alt="Living Room View" onclick="openLightbox(this.src)" />
+          <span class="slide-caption">🛏️ Living Room (Tap to Zoom)</span>
+        </div>
 
-  <!-- Slide 4: Kitchen -->
-  <div class="slide">
-    <img src="kitchen.png" alt="Kitchen View" onclick="openLightbox(this.src)" />
-    <span class="slide-caption">🍳 Kitchen (Tap to Zoom)</span>
-  </div>
+        <!-- Slide 4: Kitchen -->
+        <div class="slide">
+          <img src="kitchen.png" alt="Kitchen View" onclick="openLightbox(this.src)" />
+          <span class="slide-caption">🍳 Kitchen (Tap to Zoom)</span>
+        </div>
 
-  <!-- Slide 5: Hall -->
-  <div class="slide">
-    <img src="hall.png" alt="Hall View" onclick="openLightbox(this.src)" />
-    <span class="slide-caption">🏠 Hall (Tap to Zoom)</span>
-  </div>
+        <!-- Slide 5: Hall -->
+        <div class="slide">
+          <img src="hall.png" alt="Hall View" onclick="openLightbox(this.src)" />
+          <span class="slide-caption">🏠 Hall (Tap to Zoom)</span>
+        </div>
 
-  <!-- Slide 6: Washroom -->
-  <div class="slide">
-    <img src="washroom.png" alt="Washroom View" onclick="openLightbox(this.src)" />
-    <span class="slide-caption">🚿 Washroom (Tap to Zoom)</span>
-  </div>
-</div>
+        <!-- Slide 6: Washroom -->
+        <div class="slide">
+          <img src="washroom.png" alt="Washroom View" onclick="openLightbox(this.src)" />
+          <span class="slide-caption">🚿 Washroom (Tap to Zoom)</span>
+        </div>
+      </div>
+
       <button class="nav-btn nav-prev" id="prevBtn" aria-label="Previous slide">&#10094;</button>
       <button class="nav-btn nav-next" id="nextBtn" aria-label="Next slide">&#10095;</button>
       <div class="dots" id="dotsContainer"></div>
@@ -626,17 +639,17 @@
 
     <div class="content">
       <h1 class="title reveal">Flat No. 114 – 1st Floor, Prime Square</h1>
-      <p class="subtitle reveal">Shubhangan (Balyakheda), Indore, Madhya Pradesh</p>
+      <p class="subtitle reveal">Omaxe City 1 / Shubhangan (Balyakheda), Indore, MP</p>
 
-      <!-- Price Box -->
+      <!-- Auto-Calculated Price & Discount Box -->
       <div class="price-box reveal">
         <div class="price-left">
           <span class="price-label">Special Direct Offer</span>
-          <span class="discount-pill">🔥 6.66% OFF (Save ₹2,00,001)</span>
+          <span class="discount-pill" id="discountPill">🔥 6.67% OFF (Save ₹2,00,001)</span>
         </div>
         <div class="price-right">
-          <span class="price-strike">₹30,00,000/-</span>
-          <span class="price-value">₹27,99,999/-</span>
+          <span class="price-strike" id="strikePriceDisplay">₹30,00,000/-</span>
+          <span class="price-value" id="finalPriceDisplay">₹27,99,999/-</span>
         </div>
       </div>
 
@@ -751,15 +764,15 @@
         <div class="emi-box">
           <div class="calc-summary-grid">
             <div class="calc-metric">
-              <div class="calc-metric-val" id="emiOutput">₹20,145/mo</div>
+              <div class="calc-metric-val" id="emiOutput">₹19,450/mo</div>
               <div class="calc-metric-lbl">Monthly EMI</div>
             </div>
             <div class="calc-metric">
-              <div class="calc-metric-val blue" id="annualRoiOutput">₹2,46,500</div>
+              <div class="calc-metric-val blue" id="annualRoiOutput">₹2,38,000</div>
               <div class="calc-metric-lbl">Annual ROI Gain</div>
             </div>
             <div class="calc-metric">
-              <div class="calc-metric-val" id="fiveYrValOutput">₹43.60 L</div>
+              <div class="calc-metric-val" id="fiveYrValOutput">₹42.10 L</div>
               <div class="calc-metric-lbl">5-Yr Est. Value</div>
             </div>
           </div>
@@ -775,7 +788,7 @@
           <div class="slider-control">
             <label>
               <span>Down Payment (DP)</span>
-              <strong id="dpLabel" style="color: #38bdf8;">₹5,80,000 (20%)</strong>
+              <strong id="dpLabel" style="color: #38bdf8;">₹5,60,000 (20%)</strong>
             </label>
             <input type="range" id="dpSlider" min="10" max="70" value="20" step="5" />
           </div>
@@ -934,7 +947,7 @@
             <div class="benefit-num">20</div>
             <div class="benefit-text">
               <strong>High-Growth Indore Corridor Investment</strong>
-              <span>Prime Balyakheda location offering strong appreciation at ₹28,99,999/- (₹1L+ instant discount).</span>
+              <span>Prime Balyakheda location offering strong appreciation at <span id="benefitPriceInline">₹27,99,999/-</span>.</span>
             </div>
           </div>
         </div>
@@ -945,7 +958,7 @@
         <a class="btn btn-map" href="https://maps.app.goo.gl/ri3ZaCWWrZS81WJC7?g_st=awb" target="_blank" rel="noopener">
           📍 View Location on Google Maps
         </a>
-        <a class="btn btn-whatsapp" href="https://wa.me/917651837322?text=Hi%2C%20I%20saw%20the%20offer%20(₹28%2C99%2C999)%20for%20Flat%20114%20at%20Prime%20Square%2C%20Balyakheda.%20I%20am%20interested%20in%20a%20site%20visit." target="_blank" rel="noopener">
+        <a class="btn btn-whatsapp" id="whatsappCta" href="https://wa.me/917651837322" target="_blank" rel="noopener">
           💬 Book a Site Visit on WhatsApp
         </a>
       </div>
@@ -966,85 +979,85 @@
   </div>
 
   <script>
-    gsap.registerPlugin(ScrollTrigger);
+    // =========================================================
+    // 1. SINGLE SOURCE OF TRUTH FOR PRICING (EDIT ONLY HERE!)
+    // =========================================================
+    const ORIGINAL_PRICE = 3000000; // ₹30,00,000
+    const FINAL_PRICE    = 2799999; // ₹27,99,999 (Change this anytime—discount % & EMI auto-update!)
 
-    // 1. Above-the-fold entrance animations
-    gsap.from(".card", { y: 30, opacity: 0, duration: 0.7, ease: "power3.out" });
-    gsap.from(".badge, .year-badge", { scale: 0.7, opacity: 0, duration: 0.5, delay: 0.3, stagger: 0.1, ease: "back.out(1.7)" });
-    gsap.from(".reveal", { y: 20, opacity: 0, duration: 0.55, stagger: 0.12, delay: 0.25, ease: "power2.out" });
+    function syncPricing() {
+      const savings = Math.max(0, ORIGINAL_PRICE - FINAL_PRICE);
+      const discountPercent = ORIGINAL_PRICE > 0
+        ? ((savings / ORIGINAL_PRICE) * 100).toFixed(2)
+        : "0.00";
 
-    // 2. Pop-in animation for the 4 Specs cards
-    gsap.from(".spec-pop", {
-      scale: 0.88,
-      y: 18,
-      opacity: 0,
-      duration: 0.45,
-      stagger: 0.08,
-      ease: "back.out(1.5)",
-      scrollTrigger: {
-        trigger: ".specs",
-        start: "top 88%"
-      }
-    });
+      const formattedFinal = `₹${FINAL_PRICE.toLocaleString("en-IN")}/-`;
+      const formattedStrike = `₹${ORIGINAL_PRICE.toLocaleString("en-IN")}/-`;
 
-    // 3. Long-scroll reveal animations for sections
-    gsap.utils.toArray(".scroll-reveal").forEach((section) => {
-      gsap.from(section, {
-        y: 32,
-        opacity: 0,
-        duration: 0.6,
-        ease: "power2.out",
-        scrollTrigger: {
-          trigger: section,
-          start: "top 88%",
-          toggleActions: "play none none none"
-        }
-      });
-    });
+      document.getElementById("strikePriceDisplay").textContent = formattedStrike;
+      document.getElementById("finalPriceDisplay").textContent = formattedFinal;
+      document.getElementById("benefitPriceInline").textContent = formattedFinal;
+      document.getElementById("discountPill").textContent =
+        `🔥 ${discountPercent}% OFF (Save ₹${savings.toLocaleString("en-IN")})`;
 
-    // 4. Staggered reveal for Highlight Cards
-    gsap.from(".stagger-card", {
-      y: 22,
-      scale: 0.94,
-      opacity: 0,
-      duration: 0.45,
-      stagger: 0.08,
-      ease: "power2.out",
-      scrollTrigger: {
-        trigger: ".highlights-grid",
-        start: "top 86%"
-      }
-    });
+      const waMsg = `Hi, I saw the offer (${formattedFinal}) for Flat 114 at Omaxe City 1, Prime Square, Balyakheda. I am interested in a site visit.`;
+      document.getElementById("whatsappCta").href =
+        `https://wa.me/917651837322?text=${encodeURIComponent(waMsg)}`;
+    }
+    syncPricing();
 
-    // 5. Staggered slide-in for Layout Breakdown Rows
-    gsap.from(".stagger-row", {
-      x: -24,
-      opacity: 0,
-      duration: 0.45,
-      stagger: 0.08,
-      ease: "power2.out",
-      scrollTrigger: {
-        trigger: ".layout-list",
-        start: "top 86%"
-      }
-    });
+    // =========================================================
+    // 2. INTERACTIVE EMI & ROI CALCULATOR LOGIC
+    // =========================================================
+    const roiSlider = document.getElementById("roiSlider");
+    const dpSlider = document.getElementById("dpSlider");
+    const tenureSlider = document.getElementById("tenureSlider");
 
-    // 6. Alternating Left/Right Scroll Reveal for all 20 Benefits
-    gsap.utils.toArray(".benefit-anim").forEach((item, idx) => {
-      gsap.from(item, {
-        x: idx % 2 === 0 ? -22 : 22,
-        opacity: 0,
-        duration: 0.45,
-        ease: "power2.out",
-        scrollTrigger: {
-          trigger: item,
-          start: "top 92%",
-          toggleActions: "play none none none"
-        }
-      });
-    });
+    const roiLabel = document.getElementById("roiLabel");
+    const dpLabel = document.getElementById("dpLabel");
+    const tenureLabel = document.getElementById("tenureLabel");
 
-    // 7. Right-to-Left GSAP Slider Logic
+    const emiOutput = document.getElementById("emiOutput");
+    const annualRoiOutput = document.getElementById("annualRoiOutput");
+    const fiveYrValOutput = document.getElementById("fiveYrValOutput");
+
+    function updateCalculator() {
+      const roiPercent = parseFloat(roiSlider.value);
+      const dpPercent = parseInt(dpSlider.value, 10);
+      const years = parseInt(tenureSlider.value, 10);
+
+      // EMI calculation based on FINAL_PRICE
+      const downPayment = Math.round((FINAL_PRICE * dpPercent) / 100);
+      const loanAmount = FINAL_PRICE - downPayment;
+      const monthlyRate = 8.5 / 12 / 100;
+      const months = years * 12;
+
+      const emi = Math.round(
+        (loanAmount * monthlyRate * Math.pow(1 + monthlyRate, months)) /
+        (Math.pow(1 + monthlyRate, months) - 1)
+      );
+
+      // ROI & 5-year appreciation calculation based on FINAL_PRICE
+      const annualGain = Math.round(FINAL_PRICE * (roiPercent / 100));
+      const fiveYrEst = FINAL_PRICE * Math.pow(1 + roiPercent / 100, 5);
+
+      roiLabel.textContent = `${roiPercent.toFixed(1)}% / yr`;
+      dpLabel.textContent = `₹${downPayment.toLocaleString("en-IN")} (${dpPercent}%)`;
+      tenureLabel.textContent = `${years} Years`;
+
+      emiOutput.textContent = `₹${emi.toLocaleString("en-IN")}/mo`;
+      annualRoiOutput.textContent = `₹${annualGain.toLocaleString("en-IN")}`;
+      fiveYrValOutput.textContent = `₹${(fiveYrEst / 100000).toFixed(2)} L`;
+    }
+
+    roiSlider.addEventListener("input", updateCalculator);
+    dpSlider.addEventListener("input", updateCalculator);
+    tenureSlider.addEventListener("input", updateCalculator);
+    updateCalculator();
+
+    // =========================================================
+    // 3. RIGHT-TO-LEFT SLIDER & TOUCH SWIPE LOGIC
+    // =========================================================
     const track = document.getElementById("slidesTrack");
     const slides = document.querySelectorAll(".slide");
     const dotsContainer = document.getElementById("dotsContainer");
@@ -1071,11 +1084,15 @@
       if (currentIndex !== 0 && !propVideo.paused) {
         propVideo.pause();
       }
-      gsap.to(track, {
-        xPercent: -100 * currentIndex,
-        duration: 0.65,
-        ease: "power3.inOut"
-      });
+      if (window.gsap) {
+        gsap.to(track, {
+          xPercent: -100 * currentIndex,
+          duration: 0.65,
+          ease: "power3.inOut"
+        });
+      } else {
+        track.style.transform = `translateX(-${100 * currentIndex}%)`;
+      }
       dots.forEach((d, i) => d.classList.toggle("active", i === currentIndex));
     }
 
@@ -1103,7 +1120,6 @@
     propVideo.addEventListener("pause", startAutoSlide);
     propVideo.addEventListener("ended", () => { nextSlide(); startAutoSlide(); });
 
-    // Mobile Touch Swipe Support
     let touchStartX = 0;
     const sliderWrap = document.getElementById("sliderWrap");
     sliderWrap.addEventListener("touchstart", (e) => {
@@ -1119,55 +1135,69 @@
 
     startAutoSlide();
 
-    // 8. Interactive EMI & ROI Calculator Logic
-    const propertyPrice = 2899999;
-    const roiSlider = document.getElementById("roiSlider");
-    const dpSlider = document.getElementById("dpSlider");
-    const tenureSlider = document.getElementById("tenureSlider");
+    // =========================================================
+    // 4. GSAP & SCROLLTRIGGER ANIMATIONS
+    // =========================================================
+    if (window.gsap && window.ScrollTrigger) {
+      gsap.registerPlugin(ScrollTrigger);
 
-    const roiLabel = document.getElementById("roiLabel");
-    const dpLabel = document.getElementById("dpLabel");
-    const tenureLabel = document.getElementById("tenureLabel");
+      gsap.from(".card", { y: 30, opacity: 0, duration: 0.7, ease: "power3.out" });
+      gsap.from(".badge, .year-badge", { scale: 0.7, opacity: 0, duration: 0.5, delay: 0.3, stagger: 0.1, ease: "back.out(1.7)" });
+      gsap.from(".reveal", { y: 20, opacity: 0, duration: 0.55, stagger: 0.12, delay: 0.25, ease: "power2.out" });
 
-    const emiOutput = document.getElementById("emiOutput");
-    const annualRoiOutput = document.getElementById("annualRoiOutput");
-    const fiveYrValOutput = document.getElementById("fiveYrValOutput");
+      gsap.from(".spec-pop", {
+        scale: 0.88,
+        y: 18,
+        opacity: 0,
+        duration: 0.45,
+        stagger: 0.08,
+        ease: "back.out(1.5)",
+        scrollTrigger: { trigger: ".specs", start: "top 88%" }
+      });
 
-    function updateCalculator() {
-      const roiPercent = parseFloat(roiSlider.value);
-      const dpPercent = parseInt(dpSlider.value, 10);
-      const years = parseInt(tenureSlider.value, 10);
+      gsap.utils.toArray(".scroll-reveal").forEach((section) => {
+        gsap.from(section, {
+          y: 32,
+          opacity: 0,
+          duration: 0.6,
+          ease: "power2.out",
+          scrollTrigger: { trigger: section, start: "top 88%", toggleActions: "play none none none" }
+        });
+      });
 
-      // EMI calculation
-      const downPayment = Math.round((propertyPrice * dpPercent) / 100);
-      const loanAmount = propertyPrice - downPayment;
-      const monthlyRate = 8.5 / 12 / 100;
-      const months = years * 12;
+      gsap.from(".stagger-card", {
+        y: 22,
+        scale: 0.94,
+        opacity: 0,
+        duration: 0.45,
+        stagger: 0.08,
+        ease: "power2.out",
+        scrollTrigger: { trigger: ".highlights-grid", start: "top 86%" }
+      });
 
-      const emi = Math.round(
-        (loanAmount * monthlyRate * Math.pow(1 + monthlyRate, months)) /
-        (Math.pow(1 + monthlyRate, months) - 1)
-      );
+      gsap.from(".stagger-row", {
+        x: -24,
+        opacity: 0,
+        duration: 0.45,
+        stagger: 0.08,
+        ease: "power2.out",
+        scrollTrigger: { trigger: ".layout-list", start: "top 86%" }
+      });
 
-      // ROI & 5-year appreciation calculation
-      const annualGain = Math.round(propertyPrice * (roiPercent / 100));
-      const fiveYrEst = propertyPrice * Math.pow(1 + roiPercent / 100, 5);
-
-      roiLabel.textContent = `${roiPercent.toFixed(1)}% / yr`;
-      dpLabel.textContent = `₹${downPayment.toLocaleString("en-IN")} (${dpPercent}%)`;
-      tenureLabel.textContent = `${years} Years`;
-
-      emiOutput.textContent = `₹${emi.toLocaleString("en-IN")}/mo`;
-      annualRoiOutput.textContent = `₹${annualGain.toLocaleString("en-IN")}`;
-      fiveYrValOutput.textContent = `₹${(fiveYrEst / 100000).toFixed(2)} L`;
+      gsap.utils.toArray(".benefit-anim").forEach((item, idx) => {
+        gsap.from(item, {
+          x: idx % 2 === 0 ? -22 : 22,
+          opacity: 0,
+          duration: 0.45,
+          ease: "power2.out",
+          scrollTrigger: { trigger: item, start: "top 92%", toggleActions: "play none none none" }
+        });
+      });
     }
 
-    roiSlider.addEventListener("input", updateCalculator);
-    dpSlider.addEventListener("input", updateCalculator);
-    tenureSlider.addEventListener("input", updateCalculator);
-    updateCalculator();
-
-    // 9. Lightbox Zoom Controls
+    // =========================================================
+    // 5. LIGHTBOX ZOOM CONTROLS
+    // =========================================================
     function openLightbox(src) {
       stopAutoSlide();
       document.getElementById("lightboxImg").src = src;
